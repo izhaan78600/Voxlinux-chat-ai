@@ -1,0 +1,10 @@
+/target
+*.wav
+*.ogg
+*.mp3
+.env
+*.lock
+.DS_Store
+.idea
+.vscode
+*.sqlite
